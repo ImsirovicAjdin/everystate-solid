@@ -1,0 +1,59 @@
+{
+  "name": "@everystate/solid",
+  "version": "1.0.0",
+  "description": "EveryState Solid adapter: usePath, useIntent, useWildcard, useAsync - bridges the reactive store to Solid's fine-grained signals",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "everystate-solid-self-test": "cli.js"
+  },
+  "scripts": {
+    "test": "node self-test.js",
+    "self-test": "node self-test.js",
+    "test:integration": "node tests/solid.test.js",
+    "test:i": "node tests/solid.test.js"
+  },
+  "keywords": [
+    "everystate",
+    "solid",
+    "solidjs",
+    "signals",
+    "state-management",
+    "reactive",
+    "fine-grained",
+    "dot-path",
+    "zero-dependency",
+    "framework-adapter"
+  ],
+  "author": {
+    "name": "Ajdin Imsirovic",
+    "url": "https://www.linkedin.com/in/ajdin-imsirovic"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ImsirovicAjdin/everystate-solid"
+  },
+  "homepage": "https://github.com/ImsirovicAjdin/everystate-solid#readme",
+  "files": [
+    "*.js",
+    "*.d.ts",
+    "*.md",
+    "cli.js",
+    "tests/"
+  ],
+  "devDependencies": {
+    "@everystate/test": "^1.0.0"
+  },
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "peerDependencies": {
+    "solid-js": ">=1.6.0",
+    "@everystate/core": ">=1.0.5"
+  }
+}
