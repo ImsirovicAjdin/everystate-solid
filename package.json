@@ -1,6 +1,6 @@
 {
   "name": "@everystate/solid",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "EveryState Solid adapter: usePath, useIntent, useWildcard, useAsync - bridges the reactive store to Solid's fine-grained signals",
   "type": "module",
   "main": "index.js",
